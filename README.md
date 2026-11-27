@@ -2,6 +2,12 @@
 
 <img src="docs/images/banner.png" alt="Luigi's Mansion" width="60%">
 
+![Nintendo Switch](https://img.shields.io/badge/Nintendo%20Switch-homebrew-E60012)
+![deko3d](https://img.shields.io/badge/graphics-deko3d-5E5E5E)
+[![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/aCaza7xDZH)
+
+### [Download](https://stevensnd.github.io/lm-nx/) · [Report a problem](https://github.com/StevensND/lm-nx/issues) · [Discord](https://discord.gg/aCaza7xDZH)
+
 </div>
 <h1 align=center>Luigi's Mansion — Nintendo Switch port</h1>
 
